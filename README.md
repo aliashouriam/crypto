@@ -35,14 +35,15 @@ git clone https://github.com/aliashouriam/crypto.git
 2. نصب وابستگی‌ها:
 
 ```bash
-npm install  
+npm install
+```
 
 
 3. اجرا:
 
 ```bash
 npm start   
-
+```
 
 
 ## اهداف پروژه
