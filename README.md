@@ -1,12 +1,52 @@
-# React + Vite
+# Crypto
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+یک اپلیکیشن **رمزارزها** که اطلاعات لحظه‌ای بازار را از **CoinGecko API** دریافت و نمایش می‌دهد. این پروژه مناسب برای علاقه‌مندان به رمزارزها و یادگیری کار با **API، پردازش داده و نمودارها** است.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ویژگی‌ها
 
-## Expanding the ESLint configuration
+* 🔍 **جستجوی رمزارزها**: امکان پیدا کردن سریع ارز مورد نظر
+* 📄 **Pagination**: نمایش لیست رمزارزها در صفحات برای دسترسی آسان
+* 💰 **لیست ارزها**: نمایش تمام رمزارزهای محبوب
+* 📊 **چارت و نمودار**: تحلیل روند قیمت‌ها و تغییرات بازار
+* 💵 **قیمت لحظه‌ای**: مشاهده قیمت فعلی هر رمزارز
+* 🏦 **مارکت کپ (Market Cap)**: بررسی ارزش کل بازار هر ارز
+* 📈 **حجم کل (Total Volume)**: مشاهده حجم معاملات رمزارز
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## تکنولوژی‌ها
+
+* **API:** [CoinGecko API](https://www.coingecko.com/en/api)
+* **Frontend:** React.js
+* **Charting:** Recharts
+
+---
+
+## نصب و اجرا
+
+1. کلون کردن پروژه:
+
+```bash
+git clone https://github.com/aliashouriam/crypto.git
+```
+
+2. نصب وابستگی‌ها:
+
+```bash
+npm install  
+
+
+3. اجرا:
+
+```bash
+npm start   
+
+
+
+## اهداف پروژه
+
+* آموزش **کار با API رمزارزها**
+* نمایش **داده‌های مالی به صورت نموداری و تعاملی**
+* فراهم کردن **ابزار ساده برای تحلیل بازار رمزارزها**
