@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+body {
+    background-color: #2d3436;
+    color: #fff;
+}
+
+/* مخفی کردن اسکرول‌بار ولی همچنان اسکرول فعال باشه */
+.scrollbar-none::-webkit-scrollbar {
+  display: none; /* برای Chrome، Safari و Opera */
+}
+
+.scrollbar-none {
+  -ms-overflow-style: none;  /* برای IE و Edge */
+  scrollbar-width: none;     /* برای Firefox */
+}
